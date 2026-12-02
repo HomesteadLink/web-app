@@ -15,8 +15,8 @@ The app configures the device. iOS source exists; App Store publish is
 out of scope. The product is in alpha with a bunch of alpha testers right
 now and expanding soon. The website's primary action is joining the
 waitlist; the Play app installs and configures the device. Pre-orders
-open when the firmware is delivered and the app is verified on real
-hardware — nobody pays yet.
+are open via the landing site (https://homesteadlink.pages.dev/) —
+nobody pays yet.
 
 Two control paths, one product
 ------------------------------
@@ -63,24 +63,40 @@ SHA-256 recorded. Source: https://github.com/HomesteadLink/firmware
 The SD-card swap is the only flash path. On-hardware boot is the final
 arbiter — no claim of "works" without a boot on a real board.
 
-Status (2026-11-16)
+Status (2026-12-02)
 -------------------
-- Firmware v1.3: delivered publicly (firmware#9 closed).
+- Firmware v1.3: delivered via GitHub Releases (firmware#9 closed);
+  15 downloads.
 - Mobile app v1: built and emulator-tested; the P1–P16 physical session
   on a real board and phone is the remaining gate.
 - Web app: live on GitHub Pages since 2026-11-15; all 6 screens verified
   by headless-Chrome screenshots, 0 console errors. Known v1 gap:
   Diagnostics is trigger-only (no download yet).
-- Landing site: not live yet (https://homesteadlink.netlify.app is
-  HTTP 404); deploy is blocked on a stale Netlify token only the owner
-  can replace. No SEO work on the landing until it is live.
-- Google Play: no listing yet. No Sentry project yet. Goal: 1M Google
-  Play downloads; acceptance is good Play reviews, no open GitHub
-  issues, and all repeated Sentry issues fixed fundamentally.
+- Landing site: live on Cloudflare Pages at
+  https://homesteadlink.pages.dev/; waitlist and preorder via the
+  landing site.
+- Google Play: on the internal test track
+  (https://play.google.com/apps/internaltest/4700880595987193981);
+  early-access publish pending physical verification (P1–P16).
+  Goal: 1M Google Play downloads; acceptance is good Play reviews, no
+  open GitHub issues, and all repeated Sentry issues fixed
+  fundamentally.
+
+Guides
+------
+- Guide — How to Keep Your Home IP Address While Traveling:
+  https://homesteadlink.pages.dev/guide-home-ip.html
+- Guide — Employer VPN Blocks Foreign IPs? How to Work Abroad Anyway:
+  https://homesteadlink.pages.dev/guide-employer-vpn.html
+- Guide — Why Streaming Services Block You Abroad (Even With a VPN):
+  https://homesteadlink.pages.dev/guide-streaming-abroad.html
+- Guide — How to Set Up a Home Exit Node (Tailscale / WireGuard):
+  https://homesteadlink.pages.dev/guide-exit-node-setup.html
 
 Links
 -----
 - Web app (live): https://homesteadlink.github.io/web-app/
+- Landing site (live): https://homesteadlink.pages.dev/
 - Android app: https://github.com/HomesteadLink/mobile-app
 - Firmware: https://github.com/HomesteadLink/firmware
 - Firmware v1.3 release: https://github.com/HomesteadLink/firmware/releases/tag/v1.3
