@@ -78,9 +78,9 @@ Status (2026-12-02)
 - Google Play: on the internal test track
   (https://play.google.com/apps/internaltest/4700880595987193981);
   early-access publish pending physical verification (P1–P16).
-  Goal: 1M Google Play downloads; acceptance is good Play reviews, no
-  open GitHub issues, and all repeated Sentry issues fixed
-  fundamentally.
+  No Sentry project yet. Goal: 1M Google Play downloads; acceptance
+  is good Play reviews, no open GitHub issues, and all repeated
+  Sentry issues fixed fundamentally.
 
 Guides
 ------
